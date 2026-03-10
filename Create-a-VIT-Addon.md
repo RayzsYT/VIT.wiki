@@ -106,4 +106,4 @@ Example addon.yml file:
 # Install an addon
 
 Press `%appdata%/../local/VIT/addons` and put the **jar file of your addon** into that folder.
-Afterwards, simply restart VIT. It will boot, once the loop-handler has started.
+Afterwards, simply restart VIT. It will boot once all assets have been initialised.
