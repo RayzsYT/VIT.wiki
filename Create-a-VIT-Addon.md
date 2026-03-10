@@ -1,0 +1,109 @@
+# Example addon
+
+If you want a simple and quick example on how an VIT addon can be done, simply check out the following example.
+> https://github.com/RayzsYT/VIT/tree/master/vit-example-addon
+
+<br> <br>
+
+# Getting started
+
+Go to your IDE and create a **Maven project**.
+After creating your project, go to your `pom.xml`
+and implement the **VIT API** as follow:
+
+```xml
+<repositories>
+    <repository>
+        <id>github</id>
+        <url>https://maven.pkg.github.com/rayzsyt/vit</url>
+    </repository>
+</repositories>
+
+
+<dependencies>
+    <!-- LATEST VERSION: https://github.com/RayzsYT/VIT/packages/2894845 -->
+    <dependency>
+        <groupId>de.rayzs.vit</groupId>
+        <artifactId>vit-api</artifactId>
+        <version>LATEST-API-VERSION</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+
+<br> <br>
+
+# Create a Main class
+
+```java
+public class ExampleAddon extends Addon {
+
+    public ExampleAddon(VITAPI api, AddonDescription description) {
+        super(api, description);
+    }
+
+    @Override
+    public void onEnable() { }
+
+    @Override
+    public void onDisable() { }
+}
+```
+
+<br><br>
+
+# Register an event
+
+Straight to the point, here an example:
+```java
+    @Override
+    public void onEnable() {
+        api.getEventManager().register(this, new EventAdapter<>(StateChangeEvent.class) {
+
+            @Override
+            public void call(StateChangeEvent event) {
+                System.out.println("Detected state change! " + event);
+            }
+
+        });
+    }
+
+```
+
+<br> <br>
+
+# Create an addon.xml
+
+In order for **VIT** to recognise the aoddon, it will requires an `addon.json` file!
+There are **6** elements in total for the `addon.xml` for which **4** of them are mandatory!
+
+
+| Element | Mandatory | What is it?
+|---------|-----------|-------------
+| ID      | yes       | The name of your addon. **Must** be unique!
+| Author  | yes       | Name of the author of your addon.
+| Main    | yes       | The path to your addon's main class so it can boot properly.
+| Version | yes       | The version of your addon.
+| Purpose | no        | Purpose of your addon. Practially just a small description on what your addon does and what it serves for.
+| Website | no        | Website for more information about your addon.
+
+<br>
+
+Example addon.yml file:
+```json
+{
+  "id": "test_addon",
+  "author": "Rayzs_YT",
+  "purpose": "Prints a message in the console once the SessionState changes.",
+  "version": "1.0.0",
+  "main": "de.rayzs.vit.exampleaddon.ExampleAddon", #
+  "website": "https://github.com/RayzsYT/VIT"
+}
+```
+
+<br><br>
+
+# Install an addon
+
+Press `%appdata%/../local/VIT/addons` and put the **jar file of your addon** into that folder.
+Afterwards, simply restart VIT. It will boot, once the loop-handler has started.
