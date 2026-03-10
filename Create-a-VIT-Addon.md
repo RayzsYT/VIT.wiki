@@ -80,12 +80,12 @@ There are **6** elements in total for the `addon.json` for which **4** of them a
 
 | Element | Mandatory | What is it?
 |---------|-----------|-------------
-| ID      | yes       | The name of your addon. **Must** be unique!
-| Author  | yes       | Name of the author of your addon.
-| Main    | yes       | The path to your addon's main class so it can boot properly.
-| Version | yes       | The version of your addon.
-| Purpose | no        | Purpose of your addon. Practially just a small description on what your addon does and what it serves for.
-| Website | no        | Website for more information about your addon.
+| id      | yes       | The name of your addon. **Must** be unique!
+| author  | yes       | Name of the author of your addon.
+| main    | yes       | The path to your addon's main class so it can boot properly.
+| version | yes       | The version of your addon.
+| purpose | no        | Purpose of your addon. Practially just a small description on what your addon does and what it serves for.
+| website | no        | Website for more information about your addon.
 
 <br>
 
@@ -96,7 +96,7 @@ Example addon.yml file:
   "author": "Rayzs_YT",
   "purpose": "Prints a message in the console once the SessionState changes.",
   "version": "1.0.0",
-  "main": "de.rayzs.vit.exampleaddon.ExampleAddon", #
+  "main": "de.rayzs.vit.exampleaddon.ExampleAddon",
   "website": "https://github.com/RayzsYT/VIT"
 }
 ```
