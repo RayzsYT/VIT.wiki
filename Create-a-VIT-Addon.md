@@ -72,7 +72,7 @@ Straight to the point, here an example:
 
 <br> <br>
 
-# Create an addon.xml
+# Create an addon.json file
 
 In order for **VIT** to recognise the aoddon, it will requires an `addon.json` file!
 There are **6** elements in total for the `addon.xml` for which **4** of them are mandatory!
