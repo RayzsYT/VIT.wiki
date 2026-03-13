@@ -1,7 +1,7 @@
 # Example addon
 
 If you want a simple and quick example on how an VIT addon can be done, simply check out the following example.
-> https://github.com/RayzsYT/VIT/tree/master/vit-example-addon
+> https://github.com/RayzsYT/VIT/tree/master/vit-addon-example-addon
 
 <br> <br>
 
