@@ -89,7 +89,7 @@ There are **6** elements in total for the `addon.json` for which **4** of them a
 
 <br>
 
-Example addon.yml file:
+Example `addon.json` file:
 ```json
 {
   "id": "test_addon",
