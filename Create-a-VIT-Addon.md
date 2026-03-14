@@ -105,5 +105,18 @@ Example `addon.json` file:
 
 # Install an addon
 
-Press `%appdata%/../local/VIT/addons` and put the **jar file of your addon** into that folder.
-Afterwards, simply restart VIT. It will boot once all assets have been initialised.
+To install an addon, you simply have to put it inside your addons folder.
+<br><br>
+You can open your addons folder directly inside VIT. For that, go to the upper left ``menu bar`` and click on
+``Addons -> Open addons folder``. 
+
+<br>
+
+Alternatively you can also press ``WIN + R`` and enter ``%appdata%/../local/VIT/addons`` to open your addons folder.
+
+<br>
+
+Then simply drag and drop your **addons jar file** into the **addons folder** and reload all VIT addons by
+clicking on ``Addons -> Reload all addons`` on the top left ``menu bar``. 
+<br>
+You can also simply restart VIT. It will boot once all assets have been initialised.
