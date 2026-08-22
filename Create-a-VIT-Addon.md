@@ -33,7 +33,7 @@ and implement the **VIT API** as follow:
 
 <br> <br>
 
-# Create a Main class
+# Create an Addon Main class
 
 ```java
 public class ExampleAddon extends Addon {
@@ -82,7 +82,7 @@ There are **6** elements in total for the `addon.json` for which **4** of them a
 |---------|-----------|-------------
 | id      | yes       | The name of your addon. **Must** be unique!
 | author  | yes       | Name of the author of your addon.
-| main    | yes       | The path to your addon's main class so it can boot properly.
+| main    | yes       | The path to your addon main class so it can boot properly.
 | version | yes       | The version of your addon.
 | purpose | no        | Purpose of your addon. Practially just a small description on what your addon does and what it serves for.
 | website | no        | Website for more information about your addon.
