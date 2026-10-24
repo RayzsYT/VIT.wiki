@@ -1,7 +1,7 @@
 # Example addon
 
 If you want a simple and quick example on how an VIT addon can be done, simply check out the following example.
-> https://github.com/RayzsYT/VIT/tree/master/vit-addon-example-addon
+> https://github.com/RayzsYT/vit-addons/tree/master/example-addon
 
 <br> <br>
 
@@ -54,7 +54,9 @@ public class ExampleAddon extends Addon {
 
 # Register an event
 
-Straight to the point, here an example:
+The [javadocs](https://rayzsyt.github.io/VIT/jd/) shows all possible events you can use.
+
+But to go straight to the point for the sake of simplicity, here's an example on how to register a VIT event:
 ```java
     @Override
     public void onEnable() {
