@@ -56,7 +56,7 @@ public class ExampleAddon extends Addon {
 
 The [javadocs](https://rayzsyt.github.io/VIT/jd/) shows all possible events you can use.
 
-But to go straight to the point for the sake of simplicity, here's an example on how to register a VIT event:
+But to go straight to the point for the sake of simplicity, here's an example on how to register an VIT event:
 ```java
     @Override
     public void onEnable() {
@@ -77,7 +77,7 @@ But to go straight to the point for the sake of simplicity, here's an example on
 # Create an addon.json file
 
 In order for **VIT** to recognise the addon, it will requires an `addon.json` file!
-There are **6** elements in total for the `addon.json` for which **4** of them are mandatory!
+There are **6** elements in total for the `addon.json` for which **4** of those are mandatory!
 
 
 | Element | Mandatory | What is it?
